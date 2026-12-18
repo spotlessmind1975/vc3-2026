@@ -59,7 +59,7 @@ u = DUP(p,12)
 PRINT@x,u
 
 ' Until we reached the end of the square...
-WHILE j < 12
+WHILE j < 11
 
 	' Let’s move forward by a number of columns equal to the screen 
 	' width. Conceptually, this means moving to the next row while 
